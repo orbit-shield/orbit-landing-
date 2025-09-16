@@ -224,21 +224,6 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 3000);
     }
 
-    // Add click handlers for Launch App buttons
-    const launchButtons = document.querySelectorAll('.btn-primary');
-    launchButtons.forEach(button => {
-        if (button.textContent.trim() === 'Launch App') {
-            button.addEventListener('click', function(e) {
-                e.preventDefault();
-                showNotification('Launching Orbit Shield App...', 'info');
-                
-                // Simulate app launch
-                setTimeout(() => {
-                    showNotification('Welcome to Orbit Shield!', 'success');
-                }, 1500);
-            });
-        }
-    });
 
     // Add click handler for Get your free proposal button
     const proposalButton = document.querySelector('.cta .btn-primary');
